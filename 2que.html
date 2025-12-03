@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>2x3 Grid Layout</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); 
+            grid-template-rows: repeat(3, 150px);  
+            gap: 10px;
+        }
+        .box {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 22px;
+            font-family: Arial, sans-serif;
+        }
+        .b1 { 
+            background-color: #ff6b6b; 
+        }
+        .b2 { 
+            background-color: #4ecdc4; 
+        }
+        .b3 { 
+            background-color: #1a535c; 
+        }
+        .b4 { 
+            background-color: #ff9f1c; 
+        }
+        .b5 { 
+            background-color: #2ec4b6; 
+        }
+        .b6 {
+             background-color: #5f27cd; 
+            }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="box b1">1</div>
+    <div class="box b2">2</div>
+    <div class="box b3">3</div>
+    <div class="box b4">4</div>
+    <div class="box b5">5</div>
+    <div class="box b6">6</div>
+</div>
+
+</body>
+</html>

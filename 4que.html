@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        
+    </head>
+<body>
+
+<button id="minus">-</button>
+<span id="num"></span>
+<button id="plus">+</button>
+
+<script>
+let n = Number(localStorage.getItem("num")) || 0;
+document.getElementById("num").textContent = n;
+document.getElementById("plus").onclick = () => {
+  n++;
+  update();
+};
+document.getElementById("minus").onclick = () => {
+  n--;
+  update();
+};
+function update() {
+  document.getElementById("num").textContent = n;
+  localStorage.setItem("num", n);
+}
+</script>
+</body>
+</html>
